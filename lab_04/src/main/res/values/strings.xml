@@ -23,6 +23,9 @@
     <string name="oras">Oras:</string>
     <string name="afiseaza_oras">Afiseaza Oras</string>
     <string name="introdu_oras">Introdu Oras</string>
+    <string name="baza_de_date">Baza de Date</string>
+    <string name="lista_avioanelor">Lista avioanelor</string>
+    <string name="test">Test</string>
     <string-array name="categorii_avion">
         <item>Comercial</item>
         <item>Privat</item>
