@@ -71,6 +71,13 @@ public class MainActivity extends AppCompatActivity {
             startActivity(it);
         });
 
+        Button btnDB = findViewById(R.id.button_DB);
+
+        btnDB.setOnClickListener(view->{
+            Intent it = new Intent(MainActivity.this, DataBaseAvioane.class);
+            startActivity(it);
+        });
+
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
             Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);

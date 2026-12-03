@@ -86,7 +86,7 @@
                 android:id="@+id/txt6"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="Test"
+                android:text="@string/test"
                 android:textSize="18sp"
                 android:gravity="center"
                 android:layout_marginVertical="8dp"
