@@ -1,10 +1,176 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
-    android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:fillViewport="true"
     tools:context=".DataBaseAvioane">
 
-</androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <!-- INSERT -->
+
+        <TextView
+            android:id="@+id/tvInsert"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ADD AIRPLANE"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <EditText
+            android:id="@+id/etId"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Airplane ID"
+            android:inputType="text"
+            app:layout_constraintTop_toBottomOf="@id/tvInsert" />
+
+        <EditText
+            android:id="@+id/etModel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Model"
+            android:inputType="text"
+            app:layout_constraintTop_toBottomOf="@id/etId" />
+
+        <EditText
+            android:id="@+id/etManufacturer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Manufacturer"
+            android:inputType="text"
+            app:layout_constraintTop_toBottomOf="@id/etModel" />
+
+        <EditText
+            android:id="@+id/etFlightHours"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Flight hours"
+            android:inputType="number"
+            app:layout_constraintTop_toBottomOf="@id/etManufacturer" />
+
+        <EditText
+            android:id="@+id/etValue"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Value"
+            android:inputType="numberDecimal"
+            app:layout_constraintTop_toBottomOf="@id/etFlightHours" />
+
+        <Button
+            android:id="@+id/btnInsert"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="INSERT AIRPLANE"
+            android:onClick="insertMethod"
+            app:layout_constraintTop_toBottomOf="@id/etValue" />
+
+        <!-- UPDATE -->
+
+        <TextView
+            android:id="@+id/tvUpdate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="UPDATE AIRPLANE"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp"
+            app:layout_constraintTop_toBottomOf="@id/btnInsert"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <EditText
+            android:id="@+id/etIdUpdate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="ID of airplane to update"
+            android:inputType="text"
+            app:layout_constraintTop_toBottomOf="@id/tvUpdate" />
+
+        <EditText
+            android:id="@+id/etNewModel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="New model"
+            android:inputType="text"
+            app:layout_constraintTop_toBottomOf="@id/etIdUpdate" />
+
+        <Button
+            android:id="@+id/btnUpdate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="UPDATE AIRPLANE"
+            android:onClick="updateMethod"
+            app:layout_constraintTop_toBottomOf="@id/etNewModel" />
+
+        <!-- DELETE -->
+
+        <TextView
+            android:id="@+id/tvDelete"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="DELETE AIRPLANE"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp"
+            app:layout_constraintTop_toBottomOf="@id/btnUpdate"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <EditText
+            android:id="@+id/etIdDelete"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="ID of airplane to delete"
+            android:inputType="text"
+            app:layout_constraintTop_toBottomOf="@id/tvDelete" />
+
+        <Button
+            android:id="@+id/btnDelete"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="DELETE AIRPLANE"
+            android:onClick="deleteMethod"
+            app:layout_constraintTop_toBottomOf="@id/etIdDelete" />
+
+        <!-- SELECT ALL -->
+
+        <Button
+            android:id="@+id/btnSelect"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="SHOW ALL AIRPLANES"
+            android:onClick="selectMethod"
+            app:layout_constraintTop_toBottomOf="@id/btnDelete" />
+
+        <!-- DATABASE LIST -->
+
+        <TextView
+            android:id="@+id/tvList"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="DATABASE AIRPLANES"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp"
+            app:layout_constraintTop_toBottomOf="@id/btnSelect"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <ListView
+            android:id="@+id/listViewDB"
+            android:layout_width="match_parent"
+            android:layout_height="300dp"
+            app:layout_constraintTop_toBottomOf="@id/tvList"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</ScrollView>

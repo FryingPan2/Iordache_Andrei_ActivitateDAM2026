@@ -24,4 +24,6 @@ public interface Avion_DAO {
     @Delete
     void delete(AvionDB av);
 
+    @Query("SELECT * FROM Avioane WHERE Id = :id")
+    AvionDB getAvionById(String id);
 }
