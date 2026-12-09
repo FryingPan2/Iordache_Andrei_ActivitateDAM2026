@@ -20,6 +20,10 @@ import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
+import java.io.FileNotFoundException;
+import java.io.FileOutputStream;
+import java.io.IOException;
+
 public class IntroduAvion extends AppCompatActivity implements View.OnClickListener {
     private Avion avionSelectat;
     private int pozitieAvion = -1;
@@ -86,6 +90,20 @@ public class IntroduAvion extends AppCompatActivity implements View.OnClickListe
 
             return insets;
         });
+    }
+
+    public void salveazaInFisier(Avion avion) {
+        try {
+            FileOutputStream fos;
+            fos = openFileOutput("avione.txt", MODE_APPEND);
+            String avionStr = avion.toString() + "\n";
+            fos.write(avionStr.getBytes());
+            fos.close();
+        } catch (FileNotFoundException e) {
+            e.printStackTrace();
+        } catch (IOException e) {
+            e.printStackTrace();
+        }
     }
 
 
@@ -192,6 +210,7 @@ public class IntroduAvion extends AppCompatActivity implements View.OnClickListe
         //setResult(RESULT_OK,it);
         //finish();
 
+        salveazaInFisier(avion);
         Intent it = new Intent();
         it.putExtra("avion", avion);
         it.putExtra("pozitie_avion", pozitieAvion);

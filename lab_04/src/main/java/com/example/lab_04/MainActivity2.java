@@ -1,12 +1,15 @@
 package com.example.lab_04;
 
 import android.content.Intent;
+import android.content.SharedPreferences;
 import android.os.Bundle;
+import android.view.View;
 import android.widget.ArrayAdapter;
 import android.widget.ListView;
 import android.widget.Toast;
 
 import androidx.activity.EdgeToEdge;
+import androidx.annotation.NonNull;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
@@ -74,18 +77,51 @@ public class MainActivity2 extends AppCompatActivity {
 
         // Long press: delete the selected aircraft
         listView.setOnItemLongClickListener((parent, view, position, id) -> {
-            Avion avion = lista.remove(position);
+//            Avion avion = lista.remove(position);
+//
+//            adapter.notifyDataSetChanged();
+//
+//            Toast.makeText(
+//                    MainActivity2.this,
+//                    "Avion sters: " + avion.getModel(),
+//                    Toast.LENGTH_SHORT
+//            ).show();
 
-            adapter.notifyDataSetChanged();
+            Avion avion = lista.get(position);
+
+            salveazaSharePreferences(avion);
 
             Toast.makeText(
                     MainActivity2.this,
-                    "Avion sters: " + avion.getModel(),
+                    "Avion salvat la preferinte: " + avion.getModel(),
                     Toast.LENGTH_SHORT
             ).show();
-
             return true;
         });
+    }
+
+    public void salveazaSharePreferences(@NonNull Avion avion) {
+        SharedPreferences sp;
+        sp = getSharedPreferences("sharedPrefAvione", MODE_PRIVATE);
+        SharedPreferences.Editor editor = sp.edit();
+
+        //String prefix = avion.getId()+"_";
+        int contor = sp.getInt("contor", 0);
+        String prefix = "avion_" + contor + "_";
+
+        editor.putString(prefix+"model", avion.getModel());
+        editor.putString(prefix+"id",avion.getId());
+        editor.putString(prefix+"manufacturer",avion.getManufacturer());
+        editor.putInt(prefix+"flight_hours",avion.getFlightHours());
+        editor.putFloat(prefix+"value",avion.getValue());
+        editor.putBoolean(prefix+"disponibil",avion.isDisponibil());
+        editor.putString(prefix+"tip",avion.getTipAvion());
+        editor.putString(prefix+"categorie",avion.getCategorie());
+        editor.putFloat(prefix+"stareTehnica",avion.getStareTehnica());
+        editor.putBoolean(prefix+"inService",avion.isInServiciu());
+
+        editor.putInt("contor", contor + 1);
+        editor.commit();
     }
     @Override
     protected void onActivityResult(
