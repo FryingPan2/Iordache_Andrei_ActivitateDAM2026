@@ -29,6 +29,7 @@ public class DataBaseAvioane extends AppCompatActivity {
         EdgeToEdge.enable(this);
         setContentView(R.layout.activity_data_base_avioane);
 
+        SettingsManager.aplicaSetari(this);
 
         database = Room.databaseBuilder(this, AvionDataBase.class,"AvionDataBase").allowMainThreadQueries().build();
 

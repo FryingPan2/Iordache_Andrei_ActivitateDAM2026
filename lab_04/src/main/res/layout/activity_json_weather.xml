@@ -64,7 +64,7 @@
         android:layout_marginTop="20dp"/>
 
     <TextView
-        android:id="@+id/textViewResult"
+        android:id="@+id/textViewResult1"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:gravity="center"

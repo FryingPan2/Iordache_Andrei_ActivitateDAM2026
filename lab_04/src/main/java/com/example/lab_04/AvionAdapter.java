@@ -1,6 +1,7 @@
 package com.example.lab_04;
 
 import android.content.Context;
+import android.util.TypedValue;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
@@ -50,6 +51,11 @@ public class AvionAdapter extends BaseAdapter {
         TextView txt6 = v.findViewById(R.id.txt6);
         RatingBar rt = v.findViewById(R.id.rt);
 
+        int dimensiune = SettingsManager.getDimensiune(ctx);
+        int culoare = SettingsManager.getCuloare(ctx);
+
+        //textView.setTextSize(TypedValue.COMPLEX_UNIT_SP, dimensiune);
+        //textView.setTextColor(culoare);
         Avion av = (Avion) getItem(position);
 
         txt1.setText(av.getId());

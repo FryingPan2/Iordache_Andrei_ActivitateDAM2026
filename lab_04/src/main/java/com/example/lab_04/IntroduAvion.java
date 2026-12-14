@@ -33,6 +33,8 @@ public class IntroduAvion extends AppCompatActivity implements View.OnClickListe
         EdgeToEdge.enable(this);
         setContentView(R.layout.activity_introdu_avion);
         ///////
+        SettingsManager.aplicaSetari(this);
+
         Intent intent = getIntent();
 
         avionSelectat = intent.getParcelableExtra("avion_selectat");

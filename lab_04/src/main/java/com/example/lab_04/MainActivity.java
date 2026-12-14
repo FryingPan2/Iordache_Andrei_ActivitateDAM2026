@@ -26,6 +26,8 @@ public class MainActivity extends AppCompatActivity {
         EdgeToEdge.enable(this);
         setContentView(R.layout.activity_main);
 
+        SettingsManager.aplicaSetari(this);
+
         Button btnDate = findViewById(R.id.buton_date);
 
         btnDate.setOnClickListener(this::culegeDate);
@@ -76,6 +78,20 @@ public class MainActivity extends AppCompatActivity {
         btnDB.setOnClickListener(view->{
             Intent it = new Intent(MainActivity.this, DataBaseAvioane.class);
             startActivity(it);
+        });
+
+        Button btnfave = findViewById(R.id.btnfav);
+
+        btnfave.setOnClickListener(view->{
+            Intent it = new Intent(MainActivity.this,Avioane_favorite.class);
+            startActivity(it);
+        });
+
+        Button btnSettings = findViewById(R.id.btnSettings);
+
+        btnSettings.setOnClickListener(v -> {
+            Intent intent = new Intent(MainActivity.this, Settings.class);
+            startActivity(intent);
         });
 
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {

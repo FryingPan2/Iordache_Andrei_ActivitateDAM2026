@@ -44,6 +44,15 @@
             android:name=".DataBaseAvioane"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".Avioane_favorite"
+            android:exported="false"
+            android:theme="@style/Theme.ActivitateDAM2026"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".Settings"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
     </application>
 
 </manifest>

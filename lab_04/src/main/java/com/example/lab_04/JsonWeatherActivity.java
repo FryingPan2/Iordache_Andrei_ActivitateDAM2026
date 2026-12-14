@@ -48,6 +48,8 @@ public class JsonWeatherActivity extends AppCompatActivity implements View.OnCli
         EdgeToEdge.enable(this);
         setContentView(R.layout.activity_json_weather);
 
+        SettingsManager.aplicaSetari(this);
+
         Button btnWeather = findViewById(R.id.buttonWeather);
 
         btnWeather.setOnClickListener(this);
@@ -57,7 +59,7 @@ public class JsonWeatherActivity extends AppCompatActivity implements View.OnCli
         textViewWeather = findViewById(R.id.textViewResult);
 
         spinnerForecast = findViewById(R.id.spinnerForecast);
-        textViewResult = findViewById(R.id.textViewResult);
+        textViewResult = findViewById(R.id.textViewResult1);
 
         String[] options = {"1 zi", "5 zile"};
 

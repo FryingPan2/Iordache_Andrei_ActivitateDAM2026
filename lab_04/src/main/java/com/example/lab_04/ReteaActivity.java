@@ -39,6 +39,8 @@ public class ReteaActivity extends AppCompatActivity {
         EdgeToEdge.enable(this);
         setContentView(R.layout.activity_retea);
 
+        SettingsManager.aplicaSetari(this);
+
         listView = findViewById(R.id.list_Web);
 
 
