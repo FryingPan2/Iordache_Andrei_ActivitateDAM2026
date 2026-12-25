@@ -94,6 +94,12 @@ public class MainActivity extends AppCompatActivity {
             startActivity(intent);
         });
 
+        Button btnExtra = findViewById(R.id.btnExtra);
+
+        btnExtra.setOnClickListener(v->{
+            Intent it = new Intent(MainActivity.this,ExtrasMenu.class);
+            startActivity(it);
+        });
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
             Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);

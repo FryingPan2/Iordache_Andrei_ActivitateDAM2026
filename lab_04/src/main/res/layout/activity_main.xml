@@ -79,4 +79,10 @@
         android:layout_height="wrap_content"
         android:text="Setari"/>
 
+    <Button
+        android:id="@+id/btnExtra"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Extras" />
+
 </LinearLayout>
