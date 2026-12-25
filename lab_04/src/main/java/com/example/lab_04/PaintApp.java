@@ -1,6 +1,7 @@
 package com.example.lab_04;
 
 import android.app.AlertDialog;
+import android.content.Intent;
 import android.graphics.Color;
 import android.os.Bundle;
 import android.widget.Button;
@@ -46,6 +47,12 @@ public class PaintApp extends AppCompatActivity {
             drawingView.setEraser(true);
         });
 
+        Button btnGal = findViewById(R.id.btndrwGal);
+
+        btnGal.setOnClickListener(v->{
+            Intent it = new Intent(PaintApp.this,GalleryActivity.class);
+            startActivity(it);
+        });
         color.setOnClickListener(v -> {
 
             int[] colors = {
@@ -169,8 +176,6 @@ public class PaintApp extends AppCompatActivity {
                     Toast.LENGTH_LONG
             ).show();
         }
-
-
 
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
             Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
