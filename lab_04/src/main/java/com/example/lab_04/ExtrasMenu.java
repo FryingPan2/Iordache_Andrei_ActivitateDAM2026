@@ -26,7 +26,12 @@ public class ExtrasMenu extends AppCompatActivity {
             startActivity(it);
         });
 
+        Button btnAudio = findViewById(R.id.btnAudPl);
 
+        btnAudio.setOnClickListener(v->{
+            Intent it = new Intent(ExtrasMenu.this,AudioPlayer.class);
+            startActivity(it);
+        });
 
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
             Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());

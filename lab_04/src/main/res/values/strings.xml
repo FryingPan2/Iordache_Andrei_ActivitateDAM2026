@@ -74,4 +74,18 @@
         libero vel nunc consequat, quis tincidunt nisl eleifend. Cras bibendum enim a justo luctus
         vestibulum. Fusce dictum libero quis erat maximus, vitae volutpat diam dignissim.
     </string>
+    <string name="paint">Paint</string>
+    <string name="audio_player">Audio Player</string>
+    <string name="play">Play</string>
+    <string name="audio_playlist">Audio Playlist</string>
+    <string name="pencil">Pencil</string>
+    <string name="eraser">Eraser</string>
+    <string name="color">Color</string>
+    <string name="undo">Undo</string>
+    <string name="pencil_size">Pencil size</string>
+    <string name="eraser_size">Eraser size</string>
+    <string name="save_drawing">Save Drawing</string>
+    <string name="gallery">Gallery</string>
+    <string name="audio_player2">Audio Player</string>
+    <string name="now_playing">Now Playing</string>
 </resources>

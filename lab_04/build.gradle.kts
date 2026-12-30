@@ -50,4 +50,5 @@ dependencies {
     implementation("androidx.room:room-runtime:2.8.5")
     annotationProcessor("androidx.room:room-compiler:2.8.5")
 
+    implementation("androidx.media3:media3-exoplayer:1.11.2")
 }

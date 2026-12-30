@@ -20,28 +20,28 @@
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_weight="1"
-            android:text="Pencil" />
+            android:text="@string/pencil" />
 
         <Button
             android:id="@+id/btnEraser"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_weight="1"
-            android:text="Eraser" />
+            android:text="@string/eraser" />
 
         <Button
             android:id="@+id/btnColor"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_weight="1"
-            android:text="Color" />
+            android:text="@string/color" />
 
         <Button
             android:id="@+id/btnUndo"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_weight="1"
-            android:text="Undo" />
+            android:text="@string/undo" />
 
     </LinearLayout>
 
@@ -49,7 +49,7 @@
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Pencil size"
+        android:text="@string/pencil_size"
         android:textColor="#000000" />
 
     <SeekBar
@@ -63,7 +63,7 @@
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Eraser size"
+        android:text="@string/eraser_size"
         android:textColor="#000000" />
 
     <SeekBar
@@ -86,12 +86,12 @@
         android:id="@+id/btnSave"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Save Drawing" />
+        android:text="@string/save_drawing" />
 
     <Button
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:id="@+id/btndrwGal"
-        android:text="Gallery"/>
+        android:text="@string/gallery"/>
 
 </LinearLayout>
