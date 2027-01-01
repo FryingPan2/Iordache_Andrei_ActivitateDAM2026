@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Camera"
+    android:background="#000000">
+
+    <!-- Live camera preview -->
+    <androidx.camera.view.PreviewView
+        android:id="@+id/cameraPreview"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:scaleType="fillCenter" />
+
+    <!-- Back button -->
+    <Button
+        android:id="@+id/btnBack"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|start"
+        android:layout_margin="16dp"
+        android:text="BACK"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#66000000" />
+
+    <!-- Camera controls -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="130dp"
+        android:layout_gravity="bottom"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:background="#99000000">
+
+        <Button
+            android:id="@+id/btnTakePhoto"
+            android:layout_width="76dp"
+            android:layout_height="76dp"
+            android:text=" "
+            android:background="@drawable/shutter_button"
+            android:contentDescription="Take photo" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="TAP TO TAKE PHOTO"
+            android:textColor="#FFFFFF"
+            android:textSize="12sp"
+            android:layout_marginTop="5dp" />
+
+    </LinearLayout>
+
+
+</FrameLayout>

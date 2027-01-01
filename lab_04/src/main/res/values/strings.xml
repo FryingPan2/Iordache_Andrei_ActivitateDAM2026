@@ -100,4 +100,7 @@
     <string name="video_player">Video Player</string>
     <string name="map">Map</string>
     <string name="scanner">Scanner</string>
+    <string name="camera">Camera</string>
+    <string name="video_filming">Video Filming</string>
+    <string name="motion">Motion</string>
 </resources>

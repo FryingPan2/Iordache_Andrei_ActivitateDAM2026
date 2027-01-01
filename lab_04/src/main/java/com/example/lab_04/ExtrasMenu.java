@@ -54,6 +54,12 @@ public class ExtrasMenu extends AppCompatActivity {
             startActivity(it);
         });
 
+        Button btnCam = findViewById(R.id.btnCam);
+        btnCam.setOnClickListener(v->{
+            Intent it = new Intent(ExtrasMenu.this, CameraHome.class);
+            startActivity(it);
+        });
+
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
             Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
