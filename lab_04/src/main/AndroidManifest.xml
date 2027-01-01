@@ -5,8 +5,11 @@
         android:name="android.hardware.camera"
         android:required="false" />
 
+
+
     <uses-permission android:name="android.permission.INTERNET" />
-    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-permission android:name="android.permission.CAMERA" />
+
     <application
         android:allowBackup="true"
         android:icon="@mipmap/ic_launcher"
@@ -14,6 +17,11 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.ActivitateDAM2026">
+
+        <meta-data
+        android:name="com.google.android.geo.API_KEY"
+        android:value="${MAPS_API_KEY}" />
+
         <activity
             android:name=".MainActivity"
             android:exported="true"
@@ -78,6 +86,10 @@
             android:windowSoftInputMode="adjustResize" />
         <activity
             android:name=".Scanner"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".MapApp"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
     </application>

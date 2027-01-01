@@ -46,6 +46,14 @@ public class ExtrasMenu extends AppCompatActivity {
             startActivity(it);
         });
 
+        Button btnMp = findViewById(R.id.btnMp);
+
+        btnMp.setOnClickListener(v->{
+            Intent it = new Intent(ExtrasMenu.this,MapApp.class);
+
+            startActivity(it);
+        });
+
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
             Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
