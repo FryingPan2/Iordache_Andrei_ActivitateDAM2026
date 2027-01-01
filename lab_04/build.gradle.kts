@@ -51,4 +51,6 @@ dependencies {
     annotationProcessor("androidx.room:room-compiler:2.8.5")
 
     implementation("androidx.media3:media3-exoplayer:1.11.2")
+    implementation("androidx.media3:media3-ui:1.11.2")
+    implementation("androidx.recyclerview:recyclerview:1.4.0")
 }

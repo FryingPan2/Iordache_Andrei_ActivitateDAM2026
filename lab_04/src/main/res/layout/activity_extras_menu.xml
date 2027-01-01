@@ -21,4 +21,25 @@
         android:layout_height="wrap_content"
         android:layout_weight="1"
         android:text="@string/audio_player" />
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/btnVid"
+        android:layout_weight="1"
+        android:text="@string/video_player"/>
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/btnMp"
+        android:layout_weight="1"
+        android:text="@string/map"/>
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/btnScn"
+        android:layout_weight="1"
+        android:text="@string/scanner"/>
 </LinearLayout>

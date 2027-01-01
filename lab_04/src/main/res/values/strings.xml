@@ -88,4 +88,16 @@
     <string name="gallery">Gallery</string>
     <string name="audio_player2">Audio Player</string>
     <string name="now_playing">Now Playing</string>
+    <string name="my_video_player">MY VIDEO PLAYER</string>
+    <string name="dummy_video">Dummy Video</string>
+    <string name="choose_video_from_storage">Choose video from storage</string>
+    <string name="play_dummy_video">Play dummy video</string>
+    <string name="recently_played">Recently played</string>
+    <string name="no_videos_in_history_yet">No videos in history yet.</string>
+    <string name="player">Player</string>
+    <string name="history">History</string>
+    <string name="video_name">Video name</string>
+    <string name="video_player">Video Player</string>
+    <string name="map">Map</string>
+    <string name="scanner">Scanner</string>
 </resources>

@@ -33,6 +33,13 @@ public class ExtrasMenu extends AppCompatActivity {
             startActivity(it);
         });
 
+        Button btnVd = findViewById(R.id.btnVid);
+
+        btnVd.setOnClickListener(v->{
+            Intent it = new Intent(ExtrasMenu.this,VideoPlayer.class);
+            startActivity(it);
+        });
+
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
             Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
