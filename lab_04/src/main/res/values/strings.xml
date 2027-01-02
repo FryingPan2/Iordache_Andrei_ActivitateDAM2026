@@ -103,4 +103,7 @@
     <string name="camera">Camera</string>
     <string name="video_filming">Video Filming</string>
     <string name="motion">Motion</string>
+    <string name="open_gallery">OPEN GALLERY</string>
+    <string name="open_camera">OPEN CAMERA</string>
+    <string name="open_video_gallery">OPEN VIDEO GALLERY</string>
 </resources>

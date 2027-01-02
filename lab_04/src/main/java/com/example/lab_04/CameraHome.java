@@ -49,5 +49,11 @@ public class CameraHome extends AppCompatActivity {
             );
             startActivity(intent);
         });
+
+        Button btnOpnGalVid = findViewById(R.id.btnGalVid);
+        btnOpnGalVid.setOnClickListener(v->{
+            Intent intent = new Intent(CameraHome.this,VideoGallery.class);
+            startActivity(intent);
+        });
     }
 }

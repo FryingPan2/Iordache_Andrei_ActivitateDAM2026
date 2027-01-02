@@ -67,4 +67,6 @@ dependencies {
     implementation("com.google.mlkit:barcode-scanning:17.3.0")
 
     implementation("com.google.android.gms:play-services-maps:20.1.0")
+
+    implementation("androidx.camera:camera-video:1.7.0")
 }
